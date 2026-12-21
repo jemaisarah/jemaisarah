@@ -28,21 +28,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔍 SGCA – Inspection & Audit</h4>
-      Audit and inspection management, from planning to reports.<br/><br/>
-      <img src="https://skillicons.dev/icons?i=angular,spring,mysql" height="30"/>
+      <h4>🤖 <a href="https://github.com/jemaisarah/ai-banking-assistant">AI Banking Assistant</a></h4>
+      Multilingual banking chatbot with a local LLM + RAG. Internship project.<br/><br/>
+      <img src="https://skillicons.dev/icons?i=java,spring,react" height="30"/>
     </td>
     <td width="50%" valign="top">
-      <h4>📚 BacLab</h4>
-      Educational platform: student groups, chat, co-editing and university orientation for Tunisian students.<br/><br/>
-      <img src="https://skillicons.dev/icons?i=angular,ts" height="30"/>
+      <h4>🔍 <a href="https://github.com/jemaisarah/audit-inspection-platform">Audit & Inspection Platform</a></h4>
+      Manages bank audit missions end to end, from findings to committee reports. Final-year project.<br/><br/>
+      <img src="https://skillicons.dev/icons?i=angular,spring,mysql" height="30"/>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>♻️ Waste Collection Manager</h4>
-      Single-page app to plan and track waste collections.<br/><br/>
-      <img src="https://skillicons.dev/icons?i=angular,ts,bootstrap" height="30"/>
+      <h4>📚 <a href="https://github.com/jemaisarah/baclab">BacLab</a></h4>
+      Learning platform for bac students. Team project; I built Groups & Chat with AI voice transcription.<br/><br/>
+      <img src="https://skillicons.dev/icons?i=java,symfony,mysql" height="30"/>
     </td>
     <td width="50%" valign="top">
       <h4>⏱️ <a href="https://github.com/jemaisarah/timesheet-project">Timesheet Project</a></h4>
